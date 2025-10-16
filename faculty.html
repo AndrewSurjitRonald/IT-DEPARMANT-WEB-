@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty - Department of Information Technology</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="main-styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-subtitle">Department of</span>
+                        <strong class="logo-title">Information Technology</strong>
+                        <small class="logo-college">Sri Manakula Vinayagar Engineering College</small>
+                    </div>
+                </div>
+                
+                <nav class="navbar">
+                    <ul class="nav-menu">
+                        <li class="nav-item"><a href="index.html" class="nav-link"><i class="fas fa-home"></i><span>Home</span></a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link"><i class="fas fa-info-circle"></i><span>About Us</span></a></li>
+                        <li class="nav-item"><a href="exam-result.html" class="nav-link"><i class="fas fa-chart-line"></i><span>Results</span></a></li>
+                        <li class="nav-item"><a href="academics.html" class="nav-link"><i class="fas fa-graduation-cap"></i><span>Academics</span></a></li>
+                        <li class="nav-item"><a href="faculty.html" class="nav-link active"><i class="fas fa-users"></i><span>Faculty</span></a></li>
+                        <li class="nav-item"><a href="placements.html" class="nav-link"><i class="fas fa-briefcase"></i><span>Placements</span></a></li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle"><i class="fas fa-cogs"></i><span>More</span><i class="fas fa-chevron-down dropdown-arrow"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="research.html"><i class="fas fa-flask"></i>Research & Development</a></li>
+                                <li><a href="events.html"><i class="fas fa-calendar-alt"></i>Events & Activities</a></li>
+                                <li><a href="admissions.html"><i class="fas fa-user-plus"></i>Admission</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link contact-btn"><i class="fas fa-phone"></i><span>Contact</span></a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="search-btn" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu Overlay -->
+        <div class="mobile-menu-overlay">
+            <div class="mobile-menu">
+                <div class="mobile-menu-header">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="logo-text">
+                            <strong>IT Department</strong>
+                            <small>SMVEC</small>
+                        </div>
+                    </div>
+                    <button class="mobile-menu-close">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <nav class="mobile-nav">
+                    <ul class="mobile-nav-menu">
+                        <li><a href="index.html" class="mobile-nav-link"><i class="fas fa-home"></i>Home</a></li>
+                        <li><a href="about.html" class="mobile-nav-link"><i class="fas fa-info-circle"></i>About Us</a></li>
+                        <li><a href="exam-result.html" class="mobile-nav-link"><i class="fas fa-chart-line"></i>Exam Results</a></li>
+                        <li><a href="academics.html" class="mobile-nav-link"><i class="fas fa-graduation-cap"></i>Academics</a></li>
+                        <li><a href="faculty.html" class="mobile-nav-link active"><i class="fas fa-users"></i>Faculty</a></li>
+                        <li><a href="placements.html" class="mobile-nav-link"><i class="fas fa-briefcase"></i>Placements</a></li>
+                        <li><a href="research.html" class="mobile-nav-link"><i class="fas fa-flask"></i>Research & Development</a></li>
+                        <li><a href="events.html" class="mobile-nav-link"><i class="fas fa-calendar-alt"></i>Events & Activities</a></li>
+                        <li><a href="admissions.html" class="mobile-nav-link"><i class="fas fa-user-plus"></i>Admission</a></li>
+                        <li><a href="contact.html" class="mobile-nav-link"><i class="fas fa-phone"></i>Contact Us</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero faculty-hero">
+            <div class="container">
+                <div class="college-name">Sri Manakula Vinayagar Engineering College</div>
+                <h1>Our Faculty</h1>
+                <p>Meet our highly qualified and experienced team of educators dedicated to your success</p>
+            </div>
+        </section>
+
+        <section class="faculty-showcase">
+            <div class="container">
+                <div class="faculty-grid-24">
+                    <!-- Head of Department -->
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="WhatsApp Image 2025-10-16 at 00.10.39_cb822e0c.jpg" alt="Dr. R. Raju" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                        </div>
+                        <h3>Dr. R. Raju</h3>
+                        <p class="faculty-designation">Head of Department</p>
+                        <p class="faculty-qualifications">Ph.D.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Genetic Algorithm, Optimization Techniques, Soft Computing, Cybersecurity
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> raju@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <!-- Associate Professors -->
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="faculty-photos/dr-thilagavathi.jpg" alt="Dr. N. Thilagavathi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                        </div>
+                        <h3>Dr. N. Thilagavathi</h3>
+                        <p class="faculty-designation">Associate Professor</p>
+                        <p class="faculty-qualifications">Ph.D.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Algorithm, Artificial Intelligence, Automata Languages and Computation
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> thilagavathi@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="WhatsApp Image 2025-10-16 at 00.13.36_77c48bdc.jpg" alt="Dr. S. Balaji" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                        </div>
+                        <h3>Dr. S. Balaji</h3>
+                        <p class="faculty-designation">Associate Professor</p>
+                        <p class="faculty-qualifications">Ph.D.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Cloud Computing, Machine Learning, Data Science
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> balaji@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="faculty-photos/dr-puspita-dash.jpg" alt="Dr. Puspita Dash" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                        </div>
+                        <h3>Dr. Puspita Dash</h3>
+                        <p class="faculty-designation">Associate Professor</p>
+                        <p class="faculty-qualifications">Ph.D.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Image Processing, Machine Learning, Artificial Intelligence
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> puspita@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="faculty-photos/dr-vijayakumar.jpg" alt="Dr. B. Vijayakumar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                        </div>
+                        <h3>Dr. B. Vijayakumar</h3>
+                        <p class="faculty-designation">Associate Professor</p>
+                        <p class="faculty-qualifications">Ph.D.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Data Science and Analysis, Network Security, Internet of Things
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> vijayakumar@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="WhatsApp Image 2025-10-16 at 00.22.24_2834673c.jpg" alt="Dr. R. Anandkumar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                        </div>
+                        <h3>Dr. R. Anandkumar</h3>
+                        <p class="faculty-designation">Associate Professor</p>
+                        <p class="faculty-qualifications">Ph.D.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Cybersecurity, Machine Learning, Wireless Sensor Network
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> anandkumar@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="faculty-photos/mr-suresh.jpg" alt="Mr. R. Suresh" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                        </div>
+                        <h3>Mr. R. Suresh</h3>
+                        <p class="faculty-designation">Associate Professor</p>
+                        <p class="faculty-qualifications">M.E.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Web 3.0 and Metaverse, Blockchain & Cybersecurity, Data Science
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> suresh@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="faculty-photos/mrs-padmapriya.jpg" alt="Mrs. V. Padmapriya" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                        </div>
+                        <h3>Mrs. V. Padmapriya</h3>
+                        <p class="faculty-designation">Associate Professor</p>
+                        <p class="faculty-qualifications">M.Tech</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Computer Network, Machine Learning, Artificial Intelligence
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> padmapriya@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="WhatsApp Image 2025-10-16 at 00.28.47_f38511d4.jpg" alt="Mrs.N. Kalaiselvi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                        </div>
+                        <h3>Mrs.N. Kalaiselvi</h3>
+                        <p class="faculty-designation">Associate Professor</p>
+                        <p class="faculty-qualifications">M.E.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Data Science, Network Security, Cloud Computing
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> prabu@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="faculty-photos/mrs-poornambigai.jpg" alt="Mrs. K. Poornambigai" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                        </div>
+                        <h3>Mrs. K. Poornambigai</h3>
+                        <p class="faculty-designation">Associate Professor</p>
+                        <p class="faculty-qualifications">M.E. (Ph.D)</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Image Processing, Networking
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> poornambigai@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <!-- Assistant Professors -->
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="faculty-photos/mrs-lakshmi-prabha.jpg" alt="Mrs. M. Lakshmi Prabha" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                        </div>
+                        <h3>Mrs. M. Lakshmi Prabha</h3>
+                        <p class="faculty-designation">Assistant Professor</p>
+                        <p class="faculty-qualifications">M.Tech</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Embedded System, Internet of Things, Wireless Sensor Network
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> lakshmiprabha@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="WhatsApp Image 2025-10-16 at 00.32.24_7460caf6.jpg" alt="Mr. P. PraveenKumar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                        </div>
+                        <h3>Mr. P. PraveenKumar</h3>
+                        <p class="faculty-designation">Assistant Professor</p>
+                        <p class="faculty-qualifications">M.Tech</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Data Science and Analysis, Data Mining, Image Processing
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> praveenkumar@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="faculty-photos/mrs-vanaja.jpg" alt="Mrs. C. Vanaja" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                        </div>
+                        <h3>Mrs. C. Vanaja</h3>
+                        <p class="faculty-designation">Assistant Professor</p>
+                        <p class="faculty-qualifications">M.E.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Image Processing, Data Science, Internet of Things
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> vanaja@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="faculty-photos/ms-durgadevi.jpg" alt="Ms. L. Durgadevi" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                        </div>
+                        <h3>Ms. L. Durgadevi</h3>
+                        <p class="faculty-designation">Assistant Professor</p>
+                        <p class="faculty-qualifications">M.E.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Networking, Wireless Sensor Network, Network Security
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> durgadevi@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="faculty-photos/mr-periyasamy.jpg" alt="Mr. T. Periyasamy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                        </div>
+                        <h3>Mr. T. Periyasamy</h3>
+                        <p class="faculty-designation">Assistant Professor</p>
+                        <p class="faculty-qualifications">M.E.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Internet of Things, Big Data, Machine Learning
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> periyasamy@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="WhatsApp Image 2025-10-16 at 00.48.36_27750cb1.jpg" alt="Mr. T. Maheshwaran" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                        </div>
+                        <h3>Mr. T. Maheshwaran</h3>
+                        <p class="faculty-designation">Assistant Professor</p>
+                        <p class="faculty-qualifications">M.E.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Cloud Computing, Wireless Sensor Networks
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> maheshwaran@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="WhatsApp Image 2025-10-16 at 00.49.55_04522993.jpg" alt="Mr. R. Vijaya Prabhu" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                        </div>
+                        <h3>Mr. R. Vijaya Prabhu</h3>
+                        <p class="faculty-designation">Assistant Professor</p>
+                        <p class="faculty-qualifications">M.Tech</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Wireless Sensor Networks, Internet of Things
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> vijayaprabhu@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="WhatsApp Image 2025-10-16 at 00.49.55_04522993.jpg" alt="Mr. D. Prabhu" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                        </div>
+                        <h3>Mr. D. Prabhu</h3>
+                        <p class="faculty-designation">Assistant Professor</p>
+                        <p class="faculty-qualifications">M.Tech</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Open Source Software, E-Governance, Distributed Computing
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> prabhu@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="WhatsApp Image 2025-10-16 at 00.53.50_b6d67e50.jpg" alt="Ms. M. Madhumitha" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                        </div>
+                        <h3>Ms. M. Madhumitha</h3>
+                        <p class="faculty-designation">Assistant Professor</p>
+                        <p class="faculty-qualifications">M.Tech</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Network and Information Security, Machine Learning
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> madhumitha@smvec.ac.in
+                        </div>
+                    </div>
+
+                    <div class="faculty-card-simple">
+                        <div class="faculty-photo">
+                            <img src="WhatsApp Image 2025-10-16 at 00.54.47_eea004ad.jpg" alt="Ms. Keerthana V" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="faculty-icon" style="display: none;">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                        </div>
+                        <h3>Ms. Keerthana V</h3>
+                        <p class="faculty-designation">Assistant Professor</p>
+                        <p class="faculty-qualifications">M.E.</p>
+                        <hr class="faculty-divider">
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> Artificial Intelligence, Embedded Systems and IoT
+                        </div>
+                        <div class="faculty-email">
+                            <i class="fas fa-envelope"></i> keerthana@smvec.ac.in
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="achievements-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Faculty Achievements</h2>
+                </div>
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <h2>24</h2>
+                        <p>Total Faculty Members</p>
+                    </div>
+                    <div class="achievement-card">
+                        <h2>8</h2>
+                        <p>Ph.D. Holders</p>
+                    </div>
+                    <div class="achievement-card">
+                        <h2>75+</h2>
+                        <p>Research Publications</p>
+                    </div>
+                    <div class="achievement-card">
+                        <h2>15+</h2>
+                        <p>Years Average Experience</p>
+                    </div>
+                    <div class="achievement-card">
+                        <h2>12</h2>
+                        <p>Industry Certifications</p>
+                    </div>
+                    <div class="achievement-card">
+                        <h2>5</h2>
+                        <p>International Collaborations</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Faculty Detail Modal -->
+        <div class="faculty-modal" id="facultyModal">
+            <div class="modal-content">
+                <span class="modal-close">&times;</span>
+                <div class="modal-header">
+                    <div class="modal-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="modal-info">
+                        <h2 id="modal-name">Dr. R. Raju</h2>
+                        <p id="modal-designation">Head of Department</p>
+                        <p id="modal-qualifications">Ph.D.</p>
+                    </div>
+                </div>
+                <div class="modal-body">
+                    <div class="modal-section">
+                        <h3><i class="fas fa-graduation-cap"></i> Specialization</h3>
+                        <p id="modal-specialization">Genetic Algorithm, Optimization Techniques, Soft Computing, Cybersecurity</p>
+                    </div>
+                    <div class="modal-section">
+                        <h3><i class="fas fa-envelope"></i> Contact</h3>
+                        <p id="modal-email">raju@smvec.ac.in</p>
+                    </div>
+                    <div class="modal-section">
+                        <h3><i class="fas fa-info-circle"></i> About</h3>
+                        <p id="modal-about">Experienced educator with extensive research background in genetic algorithms and optimization techniques. Committed to providing quality education and mentoring students in their academic journey.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-column">
+                <h4>Contact Us</h4>
+                <p>
+                    Department of Information Technology<br>
+                    Sri Manakula Vinayagar Engineering College<br>
+                    Madagadipet, Puducherry - 605107
+                </p>
+                <p><i class="fas fa-phone"></i> +91-413-2655281-288</p>
+                <p><i class="fas fa-envelope"></i> it@smvec.ac.in</p>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="exam-result.html">Exam Result</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="faculty.html">Faculty</a></li>
+                    <li><a href="placements.html">Placements</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Connect With Us</h4>
+                <p>Stay updated with the latest news, events, and achievements from the IT Department.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Department of Information Technology, SMVEC. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="page-logic.js"></script>
+    <script src="animations.js"></script>
+</body>
+</html>
